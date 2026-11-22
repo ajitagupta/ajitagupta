@@ -48,7 +48,7 @@ A reproducible comparison of German and Swiss railway punctuality.
   
 ## 🛠️ Stack
  
-React · TypeScript · Next.js · Python · Flask · Django · C#/.NET · PostgreSQL · SQLAlchemy · Docker · pytest · Vitest · Playwright
+React · TypeScript · Next.js · Python · Flask · Django · C#/.NET · PostgreSQL · SQLAlchemy · Docker · GitHub Actions · pytest · Vitest · Playwright
 
 <!--
 ## 💻 Tech Ecosystem
