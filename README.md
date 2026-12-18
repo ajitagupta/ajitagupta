@@ -36,6 +36,7 @@ A reproducible comparison of German and Swiss railway punctuality.
  
 | Project | What it is |
 |---|---|
+| [Advanced Python Engineering Lab](https://github.com/ajitagupta/advanced-python-engineering-lab) | Five small Python projects on one shared setup: data validation, PDF streaming, async web requests, a task-scheduling API and weekly reports |
 | [Python Engineering Lab](https://github.com/ajitagupta/python-engineering-lab/) | A ten-stage Flask API: testing, persistence, imports, scheduling, parsing |
 | [Frontend Engineering Lab](https://github.com/ajitagupta/frontend-engineering-lab/) | React and TypeScript UI patterns, from components to end-to-end tests |
 | [spaCy Chatbots](https://github.com/ajitagupta/spacy-chatbots) | NLP chatbots for school and medical-clinic scenarios |
@@ -48,7 +49,7 @@ A reproducible comparison of German and Swiss railway punctuality.
   
 ## 🛠️ Stack
  
-React · TypeScript · Next.js · Python · Flask · Django · C#/.NET · PostgreSQL · SQLAlchemy · Docker · GitHub Actions · pytest · Vitest · Playwright
+React · TypeScript · Next.js · Python · Flask · FastAPI · Django · C#/.NET · PostgreSQL · SQLAlchemy · Docker · GitHub Actions · pytest · Vitest · Playwright
 
 <!--
 ## 💻 Tech Ecosystem
