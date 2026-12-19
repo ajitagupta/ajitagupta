@@ -8,7 +8,7 @@ At cross-ING AG, I develop software solutions for clients across industrial envi
 
 My project experience includes industrial configuration tools, ERP integrations, automated data verification, document generation and AI-assisted business applications.
 
-Alongside my professional work, I build engineering portfolios to deepen my expertise in software architecture, applied AI and machine learning. I also teach programming on DerKleineProgrammierer and TheModernSoftwareEngineer, and write technical articles on Medium.
+Beyond my professional work, I explore AI-native software engineering and applied AI through hands-on projects, technical writing and educational content across GitHub, Medium and YouTube.
 
 [![Go beyond the repos](https://img.shields.io/badge/Go%20beyond%20the%20repos-ajitagupta.com-C2410C?style=for-the-badge&labelColor=17150F)](https://ajitagupta.com/)
 
