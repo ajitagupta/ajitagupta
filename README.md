@@ -4,7 +4,7 @@
 
 🚀 **Fullstack Software Engineer | Industrial Applications | Technical Educator**
 
-At cross-ING AG, I develop software solutions for clients across industrial and enterprise environments. My work spans requirements analysis, application architecture, full-stack development, system integration, process automation, testing and deployment.
+At cross-ING AG, I develop software solutions for clients across industrial environments. My work spans requirements analysis, application architecture, full-stack development, system integration, process automation, testing and deployment.
 
 My project experience includes industrial configuration tools, ERP integrations, automated data verification, document generation and AI-assisted business applications.
 
