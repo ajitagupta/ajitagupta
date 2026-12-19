@@ -4,9 +4,11 @@
 
 🚀 **Fullstack Software Engineer | Industrial Applications | Technical Educator**
 
-At cross-ING AG I build full-stack web applications and system integrations: React and TypeScript frontends, Python and C#/.NET backends, integrations with ERP systems such as ABACUS, and Playwright-based automation.
- 
-Outside work, I teach programming and AI to beginners on **DerKleineProgrammierer** and **TheModernSoftwareEngineer**, and write technical deep-dives on Medium.
+At cross-ING AG, I develop software solutions for clients across industrial and enterprise environments. My work spans requirements analysis, application architecture, full-stack development, system integration, process automation, testing and deployment.
+
+My project experience includes industrial configuration tools, ERP integrations, automated data verification, document generation and AI-assisted business applications.
+
+Alongside my professional work, I build engineering portfolios to deepen my expertise in software architecture, applied AI and machine learning. I also teach programming on DerKleineProgrammierer and TheModernSoftwareEngineer, and write technical articles on Medium.
 
 [![Go beyond the repos](https://img.shields.io/badge/Go%20beyond%20the%20repos-ajitagupta.com-C2410C?style=for-the-badge&labelColor=17150F)](https://ajitagupta.com/)
 
