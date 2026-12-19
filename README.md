@@ -2,7 +2,7 @@
 
 > *Build amazing things. Live an amazing life.*
 
-🚀 **Fullstack Software Engineer | Enterprise and Industrial Applications | Technical Educator**
+🚀 **Fullstack Software Engineer | Industrial Applications | Technical Educator**
 
 At cross-ING AG I build full-stack web applications and system integrations: React and TypeScript frontends, Python and C#/.NET backends, integrations with ERP systems such as ABACUS, and Playwright-based automation.
  
