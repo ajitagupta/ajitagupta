@@ -38,7 +38,7 @@ A reproducible comparison of German and Swiss railway punctuality.
  
 | Project | What it is |
 |---|---|
-| [Advanced Python Engineering Lab](https://github.com/ajitagupta/advanced-python-engineering-lab) | Five hands-on Python projects exploring algorithms, performance, concurrency, software architecture and engineering best practices |
+| [Advanced Python Engineering Lab](https://github.com/ajitagupta/advanced-python-engineering-lab) | Five Python projects exploring data processing, concurrency and task scheduling |
 | [Python Engineering Lab](https://github.com/ajitagupta/python-engineering-lab/) | A ten-stage Flask API: testing, persistence, imports, scheduling, parsing |
 | [Frontend Engineering Lab](https://github.com/ajitagupta/frontend-engineering-lab/) | React and TypeScript UI patterns, from components to end-to-end tests |
 | [spaCy Chatbots](https://github.com/ajitagupta/spacy-chatbots) | NLP chatbots for school and medical-clinic scenarios |
