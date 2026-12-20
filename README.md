@@ -6,7 +6,7 @@
 
 At cross-ING AG, I develop software solutions for clients across industrial environments. My work spans requirements analysis, application architecture, full-stack development, system integration, process automation, testing and deployment.
 
-My project experience includes industrial configuration tools, ERP integrations, automated data verification, document generation and AI-assisted business applications.
+My project experience includes industrial configuration tools, ERP integrations, automated data verification, document generation and internal engineering tools.
 
 Beyond my professional work, I explore AI-native software engineering and applied AI through hands-on projects, technical writing and educational content across GitHub, Medium and YouTube.
 
